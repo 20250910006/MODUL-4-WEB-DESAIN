@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Alumni FKOM UNIKU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS_04.css">
+</head>
+<body>
+  <header>
+    <h1>Ikatan Alumni</h1>
+    <p>Fakultas Ilmu Komputer · Universitas Kuningan</p>
+    <div class="statistik">
+      <div><b id="stat-total">0</b><span>Alumni</span></div>
+      <div><b id="stat-jurusan">0</b><span>Program Studi</span></div>
+      <div><b id="stat-angkatan">0</b><span>Angkatan</span></div>
+    </div>
+  </header>
+
+  <section class="toolbar">
+    <input type="text" id="cari" placeholder="🔍 Cari berdasarkan nama atau jurusan...">
+    <select id="urut">
+      <option value="nama">Urutkan: Nama A-Z</option>
+      <option value="terbaru">Urutkan: Lulusan terbaru</option>
+    </select>
+  </section>
+
+  <div id="filter"></div>
+  <p id="info"></p>
+  <main id="daftar"></main>
+
+  <footer>UNIKU 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
